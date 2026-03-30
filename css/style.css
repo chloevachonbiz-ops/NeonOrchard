@@ -1,0 +1,436 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #2b1c57;
+  color: #e0e0ff;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 3rem;
+  background: rgba(255, 255, 255, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  color: #aef0ff;
+  text-shadow: 0 0 10px rgba(174,240,255,0.6);
+}
+
+nav a {
+  margin-left: 1.5rem;
+  font-weight: bold;
+  color: #d0d0ff;
+}
+
+.hero {
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  background: linear-gradient(135deg, #3c2b7f, #1a0f40);
+  background-image: url("../images/boliviainteligente-FrMybQQMm3c-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #c0c0ff;
+  margin-bottom: 1rem;
+}
+
+.hero-image {
+  width: 400px;
+  max-width: 80%;
+  margin: 2rem auto;
+  display: block;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #d0d0ff;
+}
+
+.hero button {
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 25px;
+  background-color: #8a7fff;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(138,127,255,0.6);
+  background-color: #a39bff;
+}
+
+.trust {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.trust h2 {
+  font-size: 2.5rem;
+  color: #aef0ff;
+  margin-bottom: 1rem;
+}
+
+.trust p.intro {
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  color: #c0e0ff;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #3b2a7a;
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #b0f0ff;
+}
+
+.card p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #d0d0ff;
+}
+
+.built {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #6c45c2;
+  color: #fff;
+}
+
+.built h2 {
+  font-size: 2.2rem;
+  color: #aef0ff;
+  margin-bottom: 2rem;
+}
+
+.built p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #c0e0ff;
+  margin-bottom: 2rem;
+}
+
+.built-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.built-images img {
+  width: 100%;
+  height: 250px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.brandback {
+  background: linear-gradient(135deg, #3c2b7f, #1a0f40);
+  background-image: url(../images/background1.png);
+  background-size: cover;
+  background-position: center;
+  padding: 6rem 4rem;
+}
+
+.brandback-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.brandback-left {
+  flex: 1 1 500px;
+}
+
+.brandback-left h1 {
+  font-size: 3rem;
+  color: #aef0ff;
+  margin-bottom: 2rem;
+}
+
+.brandback-left p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.brandback-right {
+  flex: 1 1 400px;
+}
+
+.services {
+  list-style: none;
+}
+
+.services li {
+  margin: 2rem 0;
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+  padding-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.what-we-do {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.what-we-do img {
+  max-width: 450px;
+  border-radius: 15px;
+}
+
+.what-we-do-text h2 {
+  color: #aef0ff;
+  font-size: 2.5rem; 
+}
+
+.what-we-do-text p {
+  color: #d0d0ff;
+  margin-top: 0.6rem;
+}
+
+
+.testimonials {
+  padding: 5rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.testimonials h2 {
+  font-size: 3rem;
+  color: #aef0ff;
+  margin-bottom: 3rem;
+  max-width: 500px;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.testimonial {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(174, 240, 255, 0.2);
+  backdrop-filter: blur(8px);
+}
+
+.testimonial p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #e6f7ff;
+}
+
+.testimonial span {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #aef0ff;
+  font-size: 0.9rem;
+}
+
+.testimonial:hover {
+  box-shadow: 0 0 20px rgba(174, 240, 255, 0.3);
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+.lead-designer {
+  display: flex;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+.lead-designer img {
+	max-width: 450px;
+  border-radius: 15px;
+}
+
+.designer-text h2 {
+  color: #aef0ff;
+  font-size: 1.8rem;
+}
+
+.designer-text p {
+  margin-top: 0.8rem;
+  line-height: 1.5;
+  color: #c0e0ff; 
+}
+
+.contact {
+  background: #dcd2ea;
+  padding: 60px 20px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.left, .right {
+  flex: 1 1 300px;
+}
+
+.left h1 {
+  font-size: 48px;
+  color: #5b3c99;
+}
+
+.right {
+  color: #333;
+}
+
+.form {
+  width: 100%;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form label {
+  margin: 15px 0 5px;
+  font-size: 14px;
+  color: #6c45c2;
+}
+
+.form input,
+.form textarea {
+  padding: 12px;
+  border: 2px solid #7a5bbd;
+  border-radius: 8px;
+  background: transparent;
+}
+
+.form button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  background: #4b2a7f;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.form small {
+  margin-top: 10px;
+  font-size: 12px;
+  text-align: center;
+  color: #555;
+}
+
+.footer {
+  background: url(../images/getty-images-A6Mjf24Y16U-unsplash.jpg) no-repeat center/cover;
+  height: 600px;
+  color: white;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 50, 0.7);
+  height: 100%;
+  padding: 40px;
+}
+
+.footer h2 {
+  font-size: 100px;
+  letter-spacing: 45px;
+}
+
+.footer-info {
+  margin-top: 200px;
+}
+
+.socials {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  font-size: 24px;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: rgba(255,255,255,0.05);
+  color: #c0e0ff;
+}
+
+@media (max-width: 768px) {
+  .what-we-do {
+    flex-direction: column;
+  }
+
+  .lead-designer {
+    flex-direction: column;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .what-we-do img,
+  .lead-designer img {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .testimonials h2 {
+    font-size: 2rem;
+  }
+}
